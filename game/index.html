@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Harbor GP - Kart Racing on the Dusk Docks</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #120a2e; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  #wrap { position: relative; width: 100vw; height: 100vh; }
+  canvas { width: 100%; height: 100%; display: block; }
+  #caption { display: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="caption">NEON HARBOR GP - WASD DRIVE - SPACE DRIFT - E ITEM - P PAUSE</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
